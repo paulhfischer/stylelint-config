@@ -7,7 +7,7 @@
     - '--allow-empty-input'
   additional_dependencies:
     - '@stylistic/stylelint-plugin@5.3.1'
-    - postcss@8.5.31
+    - postcss@8.5.32
     - postcss-html@2.0.0
     - stylelint@17.16.0
     - stylelint-config-html@2.0.0
