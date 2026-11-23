@@ -1,6 +1,6 @@
 {
     "name": "@paulhfischer/stylelint-config",
-    "version": "2.2.0",
+    "version": "2.3.0",
     "description": "Stylelint-config for projects.",
     "main": "index.js",
     "bin": {
@@ -16,7 +16,7 @@
     },
     "peerDependencies": {
         "@stylistic/stylelint-plugin": "6.0.1",
-        "stylelint": "18.0.0",
+        "stylelint": "18.1.0",
         "stylelint-config-html": "2.0.0",
         "stylelint-config-standard-scss": "18.0.0"
     },
