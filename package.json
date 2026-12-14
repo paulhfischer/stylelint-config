@@ -1,6 +1,6 @@
 {
     "name": "@paulhfischer/stylelint-config",
-    "version": "2.4.0",
+    "version": "2.4.1",
     "description": "Stylelint-config for projects.",
     "main": "index.js",
     "bin": {
